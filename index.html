@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Altos Sabores — lanches artesanais em São José, Santa Catarina." />
+    <title>Altos Sabores | Lanches artesanais</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/script.js" type="module"></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner container">
+        <a class="logo" href="#inicio" aria-label="Altos Sabores — início">
+          <span class="logo__mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M8 36 21 10l7 14 4-8 8 20H8Z"/><path class="logo__line" d="M14 36h20"/></svg>
+          </span>
+          <span><strong>Altos <em>Sabores</em></strong><small>Lanches artesanais</small></span>
+        </a>
+        <nav class="desktop-nav" aria-label="Menu principal">
+          <a href="#cardapio">Cardápio</a>
+          <a href="#pedido">Monte seu pedido</a>
+          <a href="#festas">Festas</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <div class="header__actions">
+          <button class="icon-button" id="open-search" type="button" aria-label="Pesquisar no site">
+            <svg aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          </button>
+          <a class="button button--small desktop-order" href="#pedido">Pedir agora</a>
+        </div>
+      </div>
+      <nav class="mobile-nav" aria-label="Menu móvel">
+        <a href="#cardapio">Cardápio</a><a href="#pedido">Meu pedido</a><a href="#festas">Festas</a><a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero__circle hero__circle--one"></div><div class="hero__circle hero__circle--two"></div>
+        <div class="hero__inner container">
+          <div class="hero__copy">
+            <span class="pill">✦ Feito com carinho em São José</span>
+            <h1>Sabor que<br /><span>chega alto.</span></h1>
+            <p>Lanches generosos, ingredientes frescos e aquele capricho que transforma uma refeição simples em um momento especial.</p>
+            <div class="hero__actions">
+              <a class="button" href="#cardapio">Ver o cardápio <span aria-hidden="true">›</span></a>
+              <a class="button button--outline" href="#contato">⌖ Como chegar</a>
+            </div>
+          </div>
+          <div class="hero__visual">
+            <img src="/images/x-bacon.png" alt="X-Bacon artesanal da Altos Sabores" />
+            <div class="hero__label"><small>Nosso favorito</small><strong>X-Bacon</strong><b>R$ 22</b></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="cardapio">
+        <div class="container">
+          <div class="section-heading">
+            <div><span class="eyebrow">Escolha o seu</span><h2>Nosso cardápio</h2></div>
+            <p>Receitas honestas, porções caprichadas e muito sabor em cada mordida.</p>
+          </div>
+          <div class="menu-grid">
+            <article class="menu-card menu-card--large" id="x-salada">
+              <img src="/images/x-salada.png" alt="X-Salada" />
+              <div class="menu-card__body"><small>Clássico da casa</small><div class="menu-card__title"><h3>X-Salada</h3><b>R$ 18,00</b></div><p>Hambúrguer suculento, queijo derretido, alface crocante e tomate fresquinho no pão macio.</p></div>
+            </article>
+            <article class="menu-card menu-card--large" id="x-bacon">
+              <img src="/images/x-bacon.png" alt="X-Bacon" />
+              <div class="menu-card__body"><small>Favorito da galera</small><div class="menu-card__title"><h3>X-Bacon</h3><b>R$ 22,00</b></div><p>Carne suculenta, queijo derretido e fatias generosas de bacon dourado e crocante.</p></div>
+            </article>
+            <article class="menu-card" id="batata">
+              <img src="/images/batata-frita.png" alt="Batata frita" />
+              <div class="menu-card__body"><small>Para acompanhar</small><div class="menu-card__title"><h3>Batata frita</h3><b>R$ 12,00</b></div><p>Sequinha e crocante por fora, macia por dentro. Perfeita para compartilhar — ou não.</p></div>
+            </article>
+            <article class="menu-card" id="refrigerante">
+              <img src="/images/refrigerante.png" alt="Refrigerante lata" />
+              <div class="menu-card__body"><small>Bem gelado</small><div class="menu-card__title"><h3>Refrigerante lata</h3><b>R$ 6,00</b></div><p>Sua escolha de refrigerante em lata, servido trincando de gelado para refrescar.</p></div>
+            </article>
+            <article class="menu-card" id="suco">
+              <img src="/images/suco-natural.png" alt="Suco natural" />
+              <div class="menu-card__body"><small>Feito na hora</small><div class="menu-card__title"><h3>Suco natural</h3><b>R$ 8,00</b></div><p>Leve, saboroso e preparado na hora com frutas frescas selecionadas.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="order-section container" id="pedido">
+        <div class="order-box">
+          <button class="expand-button" id="toggle-order" type="button" aria-expanded="false">
+            <span><small>Do seu jeito</small><strong>Monte seu pedido</strong></span><span class="expand-button__icon">+</span>
+          </button>
+          <div class="order-content" id="order-content" hidden>
+            <div class="order-layout">
+              <div class="order-list" id="order-list"></div>
+              <aside class="summary">
+                <h3>Resumo</h3>
+                <p><span>Subtotal</span><span id="subtotal">R$ 0,00</span></p>
+                <p><span>Desconto</span><span class="discount" id="discount">− R$ 0,00</span></p>
+                <div class="summary__total"><strong>Total</strong><strong id="total">R$ 0,00</strong></div>
+                <div class="summary__notice" id="discount-notice">Ganhe 10% de desconto em pedidos acima de R$ 50,00.</div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="party-section" id="festas">
+        <div class="party-intro container">
+          <div>
+            <span class="eyebrow">Momentos especiais</span><h2>Sua festa com mais sabor.</h2>
+            <p>Aniversário, confraternização ou encontro em família? Conte pra gente. Preparamos um orçamento do tamanho da sua comemoração.</p>
+            <button class="button" id="toggle-party" type="button" aria-expanded="false">♢ Solicitar orçamento</button>
+          </div>
+          <div class="party-intro__image"><img src="/images/batata-frita.png" alt="Porção da Altos Sabores para compartilhar" /></div>
+        </div>
+        <div class="party-form container" id="party-form-wrapper" hidden>
+          <form id="party-form">
+            <span class="eyebrow">Vamos celebrar</span><h3>Conte sobre o seu evento</h3>
+            <div class="form-grid">
+              <label>Nome completo<input name="name" required placeholder="Como podemos chamar você?" /></label>
+              <label>E-mail<input name="email" type="email" required placeholder="voce@email.com" /></label>
+              <label class="field-wide">Data do evento<input name="date" type="date" required /></label>
+              <label class="field-wide">Mensagem<textarea name="message" placeholder="Número de convidados, tipo de evento e o que você imagina..."></textarea></label>
+            </div>
+            <button class="button button--dark" type="submit">Enviar solicitação ›</button>
+          </form>
+          <div class="success-message" id="success-message" hidden>
+            <span>✓</span><h3>Pedido de orçamento recebido!</h3><p>Obrigado pelo contato. Nossa equipe retornará em breve para combinar todos os detalhes.</p>
+            <button id="new-request" type="button">Enviar outro pedido</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contato">
+      <div class="container">
+        <div class="footer__grid">
+          <div><a class="logo logo--footer" href="#inicio"><span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 36 21 10l7 14 4-8 8 20H8Z"/><path class="logo__line" d="M14 36h20"/></svg></span><strong>Altos <em>Sabores</em></strong></a><p>Lanches artesanais feitos com ingredientes frescos e muito capricho, no coração de São José.</p></div>
+          <div><h3>Onde estamos</h3><address>⌖ Rua Antônio Scherer<br />São José — SC</address></div>
+          <div><h3>Horário</h3><p>◷ Segunda a sábado<br /><strong>18h às 23h</strong></p></div>
+        </div>
+        <div class="footer__bottom"><span>© 2025 Altos Sabores. Todos os direitos reservados.</span><span>Imagens do cardápio criadas com inteligência artificial.</span></div>
+      </div>
+    </footer>
+
+    <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Pesquisar no site" hidden>
+      <div class="search-box">
+        <form class="search-form" id="search-form">
+          <svg aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          <input id="search-input" autocomplete="off" placeholder="O que você procura?" aria-label="Termo de pesquisa" />
+          <button id="close-search" type="button" aria-label="Fechar pesquisa">×</button>
+        </form>
+        <div class="search-results"><small id="results-title">Pesquisas rápidas</small><div id="results-list"></div></div>
+      </div>
+    </div>
+  </body>
+</html>
